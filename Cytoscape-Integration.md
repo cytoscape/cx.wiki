@@ -3,7 +3,7 @@ https://github.com/cmzmasek/cxio/wiki/Java-Library-for-CX-Serialization-and-De-s
 
 #Deployment
 
-Copy the .jar from https://github.com/cmzmasek/cx-impl/tree/master/cx-impl/target into your CytoscapeConfiguration/3/apps/installed directory.
+Copy the cx-impl-3.3.0-SNAPSHOT.jar from https://github.com/cmzmasek/cx-impl/tree/master/cx-impl/target into your CytoscapeConfiguration/3/apps/installed directory.
 
 #Cytoscape Integration (Write)
 
