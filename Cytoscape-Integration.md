@@ -46,7 +46,7 @@ The two import classes for using the cxio library from within Cytoscape are:
             cx_network_writer.run(null);
 
             // Printing the resting CX Json stream to the screen:
-            System.out.println( out.toString() );
+            System.out.println(out.toString());
         }
     }
 
