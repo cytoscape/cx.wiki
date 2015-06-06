@@ -54,15 +54,18 @@ The two import classes for using the cxio library for writing from within Cytosc
         }
     }
 
-[
-    { "nodes":[
-        {"@id":"91"},
-        {"@id":"90"} ]
-    },
-    { "edges":[
-        {"@id":"92","source":"90","target":"91"} ]
-    }
-]
+The output (the result of `System.out.println(out.toString())`) of this toy example looks like this (with indentations added):
+
+    [
+        { "nodes":[
+            {"@id":"91"},
+            {"@id":"90"} ]
+        },
+        { "edges":[
+            {"@id":"92","source":"90","target":"91"} ]
+        }
+    ]
+
 
 
 ### Current issues and limitations
