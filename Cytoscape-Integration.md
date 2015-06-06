@@ -3,11 +3,9 @@ https://github.com/cmzmasek/cxio/wiki/Java-Library-for-CX-Serialization-and-De-s
 
 #Cytoscape Integration (Write)
 
-See: https://github.com/cmzmasek/cx-impl
-
 The cxio Java library for CX serialization and de-serialization is being integrated into Cytoscape as a bundle named "[cx-impl](https://github.com/cmzmasek/cx-impl)".
 
-The two import classes for using the cxio library from within cytscape are:
+The two import classes for using the cxio library from within Cytoscape are:
 * [CxNetworkWriterFactory](https://github.com/cmzmasek/cx-impl/blob/master/cx-impl/src/main/java/org/cytoscape/io/internal/cxio/CxNetworkWriterFactory.java)
 * [CxNetworkWriter](https://github.com/cmzmasek/cx-impl/blob/master/cx-impl/src/main/java/org/cytoscape/io/internal/cxio/CxNetworkWriter.java)
 
@@ -45,7 +43,7 @@ The two import classes for using the cxio library from within cytscape are:
 
             // Using the CxNetworkWriter to write network "n" to "out"
             // (TaskMonitor is not being used, thus the argument to "run" is null):
-            cx_network_write.run(null);
+            cx_network_writer.run(null);
 
             // Printing the resting CX Json stream to the screen:
             System.out.println( out.toString() );
@@ -57,3 +55,5 @@ The two import classes for using the cxio library from within cytscape are:
 
 Currently, only nodes and edges are written as CX Json.
 The next iteration will give the client the ability to choose which aspects to include, and provide support for more aspects ([CartesianLayout](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/CartesianLayoutElement.java), [NodeAttributes](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/NodeAttributesElement.java), [EdgeAttributes](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/EdgeAttributesElement.java), ...)
+
+When this feature becomes available, additional createWriter methods will be exposed.
