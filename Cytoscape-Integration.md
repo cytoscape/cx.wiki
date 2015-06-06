@@ -1,6 +1,10 @@
 General CX documentation is here:
 https://github.com/cmzmasek/cxio/wiki/Java-Library-for-CX-Serialization-and-De-serialization
 
+#Deployment
+
+Copy the .jar from https://github.com/cmzmasek/cx-impl/tree/master/cx-impl/target into your CytoscapeConfiguration/3/apps/installed directory.
+
 #Cytoscape Integration (Write)
 
 The cxio Java library for CX serialization and de-serialization is being integrated into Cytoscape as a bundle named "[cx-impl](https://github.com/cmzmasek/cx-impl)".
