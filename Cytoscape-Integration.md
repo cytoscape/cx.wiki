@@ -9,7 +9,7 @@ Copy the cx-impl-3.3.0-SNAPSHOT.jar from https://github.com/cmzmasek/cx-impl/tre
 
 The cxio Java library for CX serialization and de-serialization is being integrated into Cytoscape as a bundle named "[cx-impl](https://github.com/cmzmasek/cx-impl)".
 
-The two import classes for using the cxio library from within Cytoscape are:
+The two import classes for using the cxio library for writing from within Cytoscape are:
 * [CxNetworkWriterFactory](https://github.com/cmzmasek/cx-impl/blob/master/cx-impl/src/main/java/org/cytoscape/io/internal/cxio/CxNetworkWriterFactory.java)
 * [CxNetworkWriter](https://github.com/cmzmasek/cx-impl/blob/master/cx-impl/src/main/java/org/cytoscape/io/internal/cxio/CxNetworkWriter.java)
 
@@ -53,6 +53,16 @@ The two import classes for using the cxio library from within Cytoscape are:
             System.out.println(out.toString());
         }
     }
+
+[
+    { "nodes":[
+        {"@id":"91"},
+        {"@id":"90"} ]
+    },
+    { "edges":[
+        {"@id":"92","source":"90","target":"91"} ]
+    }
+]
 
 
 ### Current issues and limitations
