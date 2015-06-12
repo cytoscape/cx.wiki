@@ -70,7 +70,7 @@ The output (the result of `System.out.println(out.toString())`) of this toy exam
 
 ### Current issues and limitations
 
-Currently, only nodes and edges are written as CX Json.
-The next iteration will give the client the ability to choose which aspects to include, and provide support for more aspects ([CartesianLayout](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/CartesianLayoutElement.java), [NodeAttributes](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/NodeAttributesElement.java), [EdgeAttributes](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/EdgeAttributesElement.java), ...)
+Currently, only nodes, edges, and node coordinates are written as CX Json.
+The next iteration will give the client the ability to choose which aspects to include, and provide support for more aspects ([NodeAttributes](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/NodeAttributesElement.java), [EdgeAttributes](https://github.com/cmzmasek/cxio/blob/master/cxio/src/cxio/EdgeAttributesElement.java), ...)
 
 When this feature becomes available, additional createWriter methods will be exposed.
