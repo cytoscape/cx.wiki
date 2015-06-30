@@ -1,3 +1,8 @@
+**This document is now outdated (as of 2015-06-30)**
+**Java-doc is here: http://cmzmasek.github.io/cx-impl/index.html**
+
+
+
 General CX documentation is here:
 https://github.com/cmzmasek/cxio/wiki/Java-Library-for-CX-Serialization-and-De-serialization
 
